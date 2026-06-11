@@ -1,0 +1,95 @@
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f11;
+  padding: 2rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #1a1a1f;
+  border: 0.5px solid #2e2e38;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #f0f0f5;
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #7a7a8c;
+  margin: 0 0 1.5rem;
+}
+
+.field { margin-bottom: 1.25rem; }
+
+.btnPrimary {
+  width: 100%;
+  padding: 11px;
+  background: #6c63d5;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btnPrimary:hover:not(:disabled) { background: #5a52c0; }
+.btnPrimary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.successBox {
+  background: #111116;
+  border: 0.5px solid #2e2e38;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 14px;
+  color: #b0b0c8;
+  margin-bottom: 1rem;
+}
+
+.devBox {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #1e1e10;
+  border: 0.5px solid #4a4a20;
+  border-radius: 6px;
+}
+
+.devLabel {
+  font-size: 12px;
+  color: #a0a060;
+  margin: 0 0 0.5rem;
+}
+
+.devToken {
+  display: block;
+  font-size: 11px;
+  color: #c8c880;
+  word-break: break-all;
+  margin-bottom: 0.5rem;
+}
+
+.devHint { margin: 0; font-size: 13px; }
+
+.backLink {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+.link {
+  font-size: 13px;
+  color: #5a52b0;
+  text-decoration: none;
+}
+
+.link:hover { color: #c4bff5; text-decoration: underline; }
